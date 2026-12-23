@@ -76,7 +76,7 @@ Latest on the blog: <!-- post -->[Fix Coolify too many redirects on Cloudflare](
 
 ## About the fish
 
-Mithila painting comes from my part of the world, and it is full of fish, so the one at the top keeps my GitHub calendar. Every scale is a day, every column is a week, and the newest week sits next to the gill. The stronger the colour, the busier the day. The two lotuses follow my last seven days: buds in a quiet week, full bloom in a busy one. The past year holds <!-- year -->3,105 contributions, and the busiest day was 17 May 2026 with 152<!-- /year -->. A [small script](scripts/paint.mjs) repaints it every night.
+Mithila painting comes from my part of the world, and it is full of fish, so the one at the top keeps my GitHub calendar. Every scale is a day, every column is a week, and the newest week sits next to the gill. The stronger the colour, the busier the day. The two lotuses follow my last seven days: buds in a quiet week, full bloom in a busy one. The past year holds <!-- year -->3,106 contributions, and the busiest day was 17 May 2026 with 152<!-- /year -->. A [small script](scripts/paint.mjs) repaints it every night.
 
 I studied English literature before I learned to program. It shows in my docs, and probably here too.
 
