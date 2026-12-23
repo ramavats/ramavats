@@ -7,6 +7,8 @@ import { drawFish, bloom } from './fish.mjs';
 import { plates } from './plates.mjs';
 
 const LOGIN = 'ramavats';
+// Repos that never appear under "Recently worked on".
+const SKIP = new Set([LOGIN, 'gc_bot']);
 const FEED = 'https://ramajha.dev/rss.xml';
 const root = new URL('../', import.meta.url);
 
@@ -36,7 +38,7 @@ async function loadActivity() {
 // The three public projects with the newest commits. Private repos are dropped here even if the token can see them.
 function recentWork(repos) {
   const lines = repos
-    .filter(({ repository: r, contributions }) => r.isPrivate === false && r.description && r.name !== LOGIN && contributions.nodes.length)
+    .filter(({ repository: r, contributions }) => r.isPrivate === false && r.description && !SKIP.has(r.name) && contributions.nodes.length)
     .map(({ repository: r, contributions }) => ({ ...r, at: contributions.nodes[0].occurredAt.slice(0, 10) }))
     .sort((a, b) => b.at.localeCompare(a.at) || a.name.localeCompare(b.name))
     .slice(0, 3)

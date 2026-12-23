@@ -63,9 +63,9 @@ Smaller things, built on my own:
 ## Recently worked on
 
 <!-- recent -->
-- [gc\_bot](https://github.com/ramavats/gc_bot), 23 December 2026. Telegram bot that runs comment giveaways for X: collects links, removes duplicates and moderates the session.
 - [plugport-jam](https://github.com/ramavats/plugport-jam), 12 December 2026. PlugPort's storage backend as a JAM service: verified key-value batches, state roots and proofs.
 - [seance](https://github.com/ramavats/seance), 4 December 2026. Seal a dead system into a capsule so it can still answer questions. Kiroween 2026, Resurrection.
+- [gryd-website](https://github.com/TeamGRYD/gryd-website), 2 December 2026. GRYD: Web3 builders, curators and educators from India.
 <!-- /recent -->
 
 ## Away from the editor
