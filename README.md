@@ -63,9 +63,9 @@ Smaller things, built on my own:
 ## Recently worked on
 
 <!-- recent -->
+- [gc\_bot](https://github.com/ramavats/gc_bot), 23 December 2026. Telegram bot that runs comment giveaways for X: collects links, removes duplicates and moderates the session.
 - [plugport-jam](https://github.com/ramavats/plugport-jam), 12 December 2026. PlugPort's storage backend as a JAM service: verified key-value batches, state roots and proofs.
 - [seance](https://github.com/ramavats/seance), 4 December 2026. Seal a dead system into a capsule so it can still answer questions. Kiroween 2026, Resurrection.
-- [gryd-website](https://github.com/TeamGRYD/gryd-website), 2 December 2026. GRYD: Web3 builders, curators and educators from India.
 <!-- /recent -->
 
 ## Away from the editor
@@ -76,7 +76,7 @@ Latest on the blog: <!-- post -->[Fix Coolify too many redirects on Cloudflare](
 
 ## About the fish
 
-Mithila painting comes from my part of the world, and it is full of fish, so the one at the top keeps my GitHub calendar. Every scale is a day, every column is a week, and the newest week sits next to the gill. The stronger the colour, the busier the day. The two lotuses follow my last seven days: buds in a quiet week, full bloom in a busy one. The past year holds <!-- year -->3,103 contributions, and the busiest day was 17 May 2026 with 152<!-- /year -->. A [small script](scripts/paint.mjs) repaints it every night.
+Mithila painting comes from my part of the world, and it is full of fish, so the one at the top keeps my GitHub calendar. Every scale is a day, every column is a week, and the newest week sits next to the gill. The stronger the colour, the busier the day. The two lotuses follow my last seven days: buds in a quiet week, full bloom in a busy one. The past year holds <!-- year -->3,105 contributions, and the busiest day was 17 May 2026 with 152<!-- /year -->. A [small script](scripts/paint.mjs) repaints it every night.
 
 I studied English literature before I learned to program. It shows in my docs, and probably here too.
 
